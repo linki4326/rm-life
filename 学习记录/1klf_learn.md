@@ -127,8 +127,9 @@ $$
 $$
 \hat{x}_{n+1,n} = F\hat{x}_{n,n} + G u_n + w_n
 $$
-$$$$
+$$
 P_{n,n} = (I - K_n H_k) P_{n,n-1} (I - K_n H_k)^T + K_n R_n K_n^T
+$$
 $$
 P_{n+1,n} = F P_{n,n} F^T + Q
 $$
